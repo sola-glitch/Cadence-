@@ -1,0 +1,6 @@
+{
+  "name": "Cadence",
+  "description": "A spaced-repetition flashcard study app with SM-2 scheduling, smooth card animations, keyboard shortcuts, deck importing, and topic mastery analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
